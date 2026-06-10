@@ -1,0 +1,4 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="mustiviptv" tvg-name="Musti IPTV" group-title="Channels", Musti IPTV Stream
+http://abtvab@mustiviptv.xyz:8080/get.php?username=esetdemircannn&password=8jvDiVjPZ5&type=m3u&output=mpegts
